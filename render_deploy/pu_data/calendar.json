@@ -1,0 +1,1892 @@
+{
+  "generated_at": "2026-10-29T17:08:55",
+  "count": 151,
+  "events": [
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-06-02",
+      "end_date": "2026-06-03",
+      "event": "預選第一階段：大一生 大二生 交換學生 碩博士生",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-06-04",
+      "end_date": "2026-06-05",
+      "event": "預選第一階段：大三生 大四生 延畢生 碩博士生",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-06-06",
+      "end_date": "2026-06-07",
+      "event": "預選第一階段：不限年級",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-06-11",
+      "end_date": "2026-06-11",
+      "event": "預選結果公告 下午後",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-06-15",
+      "end_date": "2026-06-17",
+      "event": "第二階段 不限年級",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-06-25",
+      "end_date": "2026-06-25",
+      "event": "(2) 通識涵養課程開放同年級跨班及重補修時段預選(不可上修)。預選結果公告 後",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-06-29",
+      "end_date": "2026-09-21",
+      "event": "第二階段：網路(快速) 退選 不限年級",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-08-01",
+      "end_date": "2026-08-01",
+      "event": "國際學生新生註冊",
+      "tags": [
+        "註冊"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-08-01",
+      "end_date": "2026-09-02",
+      "event": "復學生線上復學",
+      "tags": [
+        "休退學"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-08-01",
+      "end_date": "2026-09-11",
+      "event": "就學貸款申請",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-08-07",
+      "end_date": "2026-08-07",
+      "event": "暑修(上)結束",
+      "tags": [
+        "暑修"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-08-07",
+      "end_date": "2026-08-07",
+      "event": "本校特殊放假日",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-08-08",
+      "end_date": "2026-08-08",
+      "event": "全校停電(高壓檢測)",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-08-10",
+      "end_date": "2026-08-10",
+      "event": "暑修(下)上課",
+      "tags": [
+        "暑修"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-08-15",
+      "end_date": "2026-08-17",
+      "event": "115 年專門職業及技術人員高等會計師、不動產估價師、專利師、民間公證人、植物診療師考試",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-08-31",
+      "end_date": "2026-09-01",
+      "event": "實驗室急救教育訓練",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-02",
+      "end_date": "2026-09-03",
+      "event": "實驗室安全教育訓練",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-03",
+      "end_date": "2026-09-04",
+      "event": "主管共識營",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-05",
+      "end_date": "2026-09-06",
+      "event": "新生進住",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-06",
+      "end_date": "2026-09-06",
+      "event": "新生家長日",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-07",
+      "end_date": "2026-09-07",
+      "event": "第二階段：不限年級",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-07",
+      "end_date": "2026-09-07",
+      "event": "復學生、延畢生線上選課",
+      "tags": [
+        "選課",
+        "休退學"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-07",
+      "end_date": "2026-09-08",
+      "event": "新生啟航週",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-07",
+      "end_date": "2026-09-11",
+      "event": "新進學生輔系/雙主修/學程申請及轉系生主/輔系(雙主修)互換申請",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-08",
+      "end_date": "2026-09-08",
+      "event": "加退選第一輪：大四生延畢生碩博士生",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-08",
+      "end_date": "2026-09-11",
+      "event": "第一輪課程加退選",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-09",
+      "end_date": "2026-09-09",
+      "event": "加退選第一輪：3. 各年級學生請於規定時間上網辦理課程加選或退選。大三生",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-10",
+      "end_date": "2026-09-10",
+      "event": "加退選第一輪：大二生",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-11",
+      "end_date": "2026-09-11",
+      "event": "加退選第一輪：大一生交換學生碩博士生",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-11",
+      "end_date": "2026-09-11",
+      "event": "暑修(下)結束、全校教師知能研習、全校導師輔導座談會議",
+      "tags": [
+        "暑修"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-12",
+      "end_date": "2026-09-13",
+      "event": "舊生進住",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-14",
+      "end_date": "2026-09-14",
+      "event": "開學、96 年次兵役緩徵申請",
+      "tags": [
+        "開學",
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-14",
+      "end_date": "2026-10-12",
+      "event": "弱勢學生助學金申請",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-17",
+      "end_date": "2026-09-17",
+      "event": "原住民族學生座談會",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-18",
+      "end_date": "2026-09-18",
+      "event": "第二輪：大四生延畢生碩博士生",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-18",
+      "end_date": "2026-09-22",
+      "event": "第二輪課程加退選",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-19",
+      "end_date": "2026-09-19",
+      "event": "第二輪：大三生",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-20",
+      "end_date": "2026-09-20",
+      "event": "第二輪：大二生",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-21",
+      "end_date": "2026-09-21",
+      "event": "前至網路(快速)退選系統完成退選作業，逾期恕不予受理，務必留",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-21",
+      "end_date": "2026-09-21",
+      "event": "第二輪：大一生交換學生",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-21",
+      "end_date": "2026-09-21",
+      "event": "防災與避難疏散演練",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-22",
+      "end_date": "2026-09-22",
+      "event": "第二輪：碩博士生",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-23",
+      "end_date": "2026-09-23",
+      "event": "第二輪",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-24",
+      "end_date": "2026-09-24",
+      "event": "開學彌撒",
+      "tags": [
+        "開學"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-24",
+      "end_date": "2026-09-30",
+      "event": "停修：線上 選課 靜宜大學→e 校園服務網 →外校生校際選課系統",
+      "tags": [
+        "選課",
+        "停修"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-24",
+      "end_date": "2026-10-01",
+      "event": "停修：校際 選課 文興二樓綜合業務組 (非上班日暫停辦理)",
+      "tags": [
+        "選課",
+        "停修"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-25",
+      "end_date": "2026-09-25",
+      "event": "中秋節",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-28",
+      "end_date": "2026-09-28",
+      "event": "孔子誕辰紀念日(教師節)",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-09-29",
+      "end_date": "2026-10-02",
+      "event": "選課清單 自行下載並檢查保管",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-10-03",
+      "end_date": "2026-10-03",
+      "event": "聖狄奧多格倫姆姆慶日",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-10-09",
+      "end_date": "2026-10-09",
+      "event": "國慶日補假",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-10-10",
+      "end_date": "2026-10-10",
+      "event": "國慶日",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-10-25",
+      "end_date": "2026-10-25",
+      "event": "台灣光復暨金門古寧頭大捷紀念日",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-10-26",
+      "end_date": "2026-10-26",
+      "event": "台灣光復暨金門古寧頭大捷紀念日補假",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-10-27",
+      "end_date": "2026-10-27",
+      "event": "休退學學雜等費退還三分之二截止日",
+      "tags": [
+        "休退學"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-10-29",
+      "end_date": "2026-10-29",
+      "event": "創校人蓋夏姆姆追思紀念彌撒",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-11-02",
+      "end_date": "2026-11-06",
+      "event": "期中考",
+      "tags": [
+        "期中考"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-11-14",
+      "end_date": "2026-11-14",
+      "event": "115 年國軍志願役專業預備軍官預備士官班考選",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-11-16",
+      "end_date": "2026-11-20",
+      "event": "學雜費退費",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-11-21",
+      "end_date": "2026-11-22",
+      "event": "資訊多元認證校園考",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-11-28",
+      "end_date": "2026-11-28",
+      "event": "地方公職人員選舉投票",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "event": "聖誕點燈",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-04",
+      "event": "新申請/變更及放棄輔系、雙主修、學程",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-06",
+      "event": "停修不限年級",
+      "tags": [
+        "停修"
+      ],
+      "needs_review": false,
+      "source_url": "https://dorac.pu.edu.tw/var/file/59/1059/img/453/schedule.pdf",
+      "source_title": "1151選課時間表"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-11-30",
+      "end_date": "2026-12-06",
+      "event": "停修申請",
+      "tags": [
+        "停修",
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "event": "全校師生座談會",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "event": "休退學學雜等費退還三分之一截止日",
+      "tags": [
+        "休退學"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-07",
+      "end_date": "2026-12-24",
+      "event": "第 2 學期就學優待減申請",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-20",
+      "event": "教學意見反應調查",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-10",
+      "event": "校慶大會",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "event": "第二學期宿舍床位放棄申請截止日",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "event": "全校運動大會、全球校友回娘家(全校上班日)",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-20",
+      "event": "第 2 學期課程第一階段預選",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "event": "聖誕校園路跑",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "event": "感恩餐會",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-21",
+      "end_date": "2026-12-21",
+      "event": "特殊教育獎助金申請截止",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "event": "耶穌聖誕夜彌撒、本學期申請休/退學截止、大一英文(一)期末會考(班會時間)",
+      "tags": [
+        "期末考",
+        "休退學",
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "event": "行憲紀念日、耶穌聖誕節、校慶日",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-31",
+      "event": "期末考",
+      "tags": [
+        "期末考"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-28",
+      "end_date": "2027-01-18",
+      "event": "教師登錄成績",
+      "tags": [
+        "成績"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "event": "大一英文(一)期末會考(班會時間)",
+      "tags": [
+        "期末考"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "event": "開國紀念日",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-06",
+      "event": "第 2 學期課程第二階段預選",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-15",
+      "event": "彈性教學(學生自主學習活動)",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2027-01-15",
+      "end_date": "2027-02-19",
+      "event": "第 2 學期就學貸款申請",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-17",
+      "event": "住宿生期末離舍",
+      "tags": [
+        "期末考"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-18",
+      "event": "寒假開始、校務會議",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-26",
+      "event": "復學生線上復學",
+      "tags": [
+        "休退學"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2027-01-22",
+      "end_date": "2027-01-22",
+      "event": "調整放假日(12/12全校運動大會、全球校友回娘家補休)",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "1",
+      "start_date": "2027-01-29",
+      "end_date": "2027-01-29",
+      "event": "調整放假日(4/10 大學甄試入學說明會補休)",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/331303431.pdf",
+      "source_title": "115學年度(1)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-02-01",
+      "end_date": "2027-02-01",
+      "event": "國際學生新生註冊",
+      "tags": [
+        "註冊"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-02-01",
+      "end_date": "2027-02-12",
+      "event": "春節放假(2/6 大年初一)",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-02-15",
+      "end_date": "2027-02-15",
+      "event": "新春團拜、復學生/延畢生線上選課",
+      "tags": [
+        "選課",
+        "休退學"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-02-16",
+      "end_date": "2027-02-16",
+      "event": "實驗室安全教育訓練",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-02-16",
+      "end_date": "2027-02-19",
+      "event": "第一輪課程加退選",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-19",
+      "event": "全校導師輔導知能研習",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-21",
+      "event": "住宿生進住",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-02-22",
+      "end_date": "2027-02-22",
+      "event": "開學、97 年次兵役緩徵申請",
+      "tags": [
+        "開學",
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-02-25",
+      "end_date": "2027-02-25",
+      "event": "原住民族學生座談會",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-02-26",
+      "end_date": "2027-03-02",
+      "event": "第二輪課程加退選",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "event": "和平紀念日",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-03-01",
+      "end_date": "2027-03-01",
+      "event": "和平紀念日補假",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-03-04",
+      "end_date": "2027-03-04",
+      "event": "開學彌撒",
+      "tags": [
+        "開學"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-03-08",
+      "end_date": "2027-03-19",
+      "event": "116 學年度學士班轉系申請",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-03-21",
+      "end_date": "2027-03-27",
+      "event": "聖週",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-03-26",
+      "end_date": "2027-03-26",
+      "event": "耶穌受難日",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-03-28",
+      "end_date": "2027-03-28",
+      "event": "復活節",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-04-02",
+      "end_date": "2027-04-02",
+      "event": "調整放假日(5/22 大學申請入學第二階段面試補休)",
+      "tags": [
+        "放假",
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-04-04",
+      "end_date": "2027-04-04",
+      "event": "兒童節",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-04-05",
+      "end_date": "2027-04-05",
+      "event": "民族掃墓節",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-04-06",
+      "end_date": "2027-04-06",
+      "event": "兒童節補假",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-04-07",
+      "end_date": "2027-04-07",
+      "event": "休退學學雜等費退還三分之二截止日",
+      "tags": [
+        "休退學"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-04-07",
+      "end_date": "2027-04-29",
+      "event": "學士生修習碩士班課程甄選申請",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-04-10",
+      "end_date": "2027-04-10",
+      "event": "大學甄試入學說明會(全校上班日)",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-04-12",
+      "end_date": "2027-04-16",
+      "event": "期中考",
+      "tags": [
+        "期中考"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-04-26",
+      "end_date": "2027-04-29",
+      "event": "學雜費退費",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-04-30",
+      "end_date": "2027-04-30",
+      "event": "勞動節補假",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-05-01",
+      "end_date": "2027-05-01",
+      "event": "勞動節",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-05-10",
+      "end_date": "2027-05-14",
+      "event": "新申請/變更及放棄輔系、雙主修、學程",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-05-10",
+      "end_date": "2027-05-16",
+      "event": "停修申請、暑修(上)課程預選",
+      "tags": [
+        "選課",
+        "停修",
+        "暑修",
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-05-13",
+      "end_date": "2027-05-13",
+      "event": "全校師生座談會",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-05-17",
+      "end_date": "2027-05-17",
+      "event": "休退學學雜等費退還三分之一截止日",
+      "tags": [
+        "休退學"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-05-17",
+      "end_date": "2027-05-23",
+      "event": "四年級教學意見反應調查",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-05-17",
+      "end_date": "2027-06-04",
+      "event": "116 學年度就學優待減免申請",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-05-21",
+      "end_date": "2027-05-21",
+      "event": "大四生申請本學期休/退學截止",
+      "tags": [
+        "休退學",
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-05-21",
+      "end_date": "2027-05-22",
+      "event": "116 學年度大學申請入學第二階段面試(全校上班日、不上課)",
+      "tags": [
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-05-24",
+      "end_date": "2027-05-28",
+      "event": "四年級期末考",
+      "tags": [
+        "期末考"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-05-24",
+      "end_date": "2027-05-30",
+      "event": "教師登錄四年級課程成績、暑修(上)課程加退選",
+      "tags": [
+        "選課",
+        "成績",
+        "暑修"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-05-25",
+      "end_date": "2027-06-06",
+      "event": "教學意見反應調查",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-01",
+      "end_date": "2027-06-06",
+      "event": "116 學年度第 1 學期課程第一階段預選",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-03",
+      "end_date": "2027-06-03",
+      "event": "大一英文(二)期末會考(班會時間)",
+      "tags": [
+        "期末考"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-04",
+      "end_date": "2027-06-04",
+      "event": "畢業彌撒、非大四生申請本學期休/退學截止",
+      "tags": [
+        "畢業",
+        "休退學",
+        "申請"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-05",
+      "end_date": "2027-06-05",
+      "event": "畢業典禮(全校上班日)",
+      "tags": [
+        "畢業"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-07",
+      "end_date": "2027-06-11",
+      "event": "期末考",
+      "tags": [
+        "期末考"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-07",
+      "end_date": "2027-06-28",
+      "event": "教師登錄成績",
+      "tags": [
+        "成績"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-09",
+      "end_date": "2027-06-09",
+      "event": "端午節",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-10",
+      "end_date": "2027-06-10",
+      "event": "大一英文(二)期末會考(班會時間)",
+      "tags": [
+        "期末考"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-14",
+      "end_date": "2027-06-16",
+      "event": "116 學年度第 1 學期課程第二階段預選",
+      "tags": [
+        "選課"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-14",
+      "end_date": "2027-06-20",
+      "event": "暑修(下)課程預選",
+      "tags": [
+        "選課",
+        "暑修"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-14",
+      "end_date": "2027-06-25",
+      "event": "彈性教學(學生自主學習活動)",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-23",
+      "end_date": "2027-06-30",
+      "event": "暑修(下)課程加退選",
+      "tags": [
+        "選課",
+        "暑修"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-25",
+      "end_date": "2027-06-25",
+      "event": "調整放假日(6/5 畢業典禮補休)",
+      "tags": [
+        "放假",
+        "畢業"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-26",
+      "end_date": "2027-06-27",
+      "event": "住宿生期末離舍",
+      "tags": [
+        "期末考"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-28",
+      "end_date": "2027-06-28",
+      "event": "暑假開始、校務會議",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-06-29",
+      "end_date": "2027-06-29",
+      "event": "暑修(上)上課",
+      "tags": [
+        "暑修"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-07-02",
+      "end_date": "2027-07-02",
+      "event": "本校特殊放假日",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-07-09",
+      "end_date": "2027-07-09",
+      "event": "本校特殊放假日",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-07-12",
+      "end_date": "2027-07-16",
+      "event": "全校共休週(本校特殊放假日)",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-07-23",
+      "end_date": "2027-07-23",
+      "event": "本校特殊放假日",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-07-29",
+      "end_date": "2027-07-29",
+      "event": "新舊主管交接及主管佈達典禮",
+      "tags": [],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    },
+    {
+      "academic_year": "115",
+      "semester": "2",
+      "start_date": "2027-07-30",
+      "end_date": "2027-07-30",
+      "event": "本校特殊放假日",
+      "tags": [
+        "放假"
+      ],
+      "needs_review": false,
+      "source_url": "https://www.pu.edu.tw/var/file/0/1000/img/968245171.pdf",
+      "source_title": "115學年度(2)行事曆"
+    }
+  ]
+}
